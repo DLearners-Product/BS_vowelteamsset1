@@ -14,7 +14,7 @@ public class GetValues : MonoBehaviour
     void Start()
     {
         OBJ_getvalues = this;
-        StartCoroutine(GetChildInformation());
+       // StartCoroutine(GetChildInformation());
     }
 
     IEnumerator GetChildInformation()

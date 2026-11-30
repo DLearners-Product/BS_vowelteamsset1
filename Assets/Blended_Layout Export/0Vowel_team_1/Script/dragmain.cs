@@ -1,8 +1,6 @@
-﻿using System.Collections;
-using System.Collections.Generic;
+﻿using DLearners.PopUp;
 using UnityEngine;
 using UnityEngine.UI;
-using UnityEngine.EventSystems;
 
 public class dragmain : MonoBehaviour
 {
@@ -10,22 +8,22 @@ public class dragmain : MonoBehaviour
     public GameObject[] GA_Questions;
     public int I_Qcount, I_Anscount;
 
-    public GameObject  G_final;
     public AudioSource AS_crt, AS_wrg;
     public AudioClip[] AC_Clips;
 
+    public Button nextButton;
    
     public void Start()
     {
+        nextButton.interactable = false;
         OBJ_dragmain = this;
         I_Qcount = -1;
-        G_final.SetActive(false);
         
         showquestion();
     }
     public void showquestion()
     {
-        
+        nextButton.interactable = false;
         if (I_Qcount<GA_Questions.Length-1)
         {
             I_Qcount++;
@@ -43,9 +41,11 @@ public class dragmain : MonoBehaviour
         }
         else
         {
-            G_final.SetActive(true);
+#if DLWHITE_LABEL
+            PopUpsManager.Instance.ShowPopup(NormalPopUpTypes.ScoringActivityCompletePopUp);
+#endif
         }
-        
+
     }
 
     public void BUT_next()
@@ -61,6 +61,8 @@ public class dragmain : MonoBehaviour
         {
             GA_Questions[I_Qcount].transform.GetChild(0).transform.GetChild(3).gameObject.SetActive(true);
         }
+
+        nextButton.interactable = true;
     }
     public void THI_wrg()
     {

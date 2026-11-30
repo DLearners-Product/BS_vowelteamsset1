@@ -6,6 +6,16 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/WhiteLabel/Loading/Loading.unity
+    guid: e53febc2a074d8f4c8f391eb9bc641d3
+  - enabled: 1
+    path: Assets/WhiteLabel/White_Label_Manager/WhiteLabel.unity
+    guid: 8ffdc7f88f85b964cb231e1e45850698
+  - enabled: 1
     path: Assets/Scenes/Blended_session.unity
     guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 0
+    path: Assets/WhiteLabel/Testing/Testing.unity
+    guid: 1aa45deae4089624e892e015581cb91c
   m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

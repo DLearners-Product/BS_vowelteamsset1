@@ -1,8 +1,6 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+﻿using System.Collections.Generic;
 
-[SerializeField]
+[System.Serializable]
 public class Html_values
 {
     public List<Html_List> myLists;

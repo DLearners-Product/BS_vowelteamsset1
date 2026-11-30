@@ -33,18 +33,18 @@ public class Bridge : MonoBehaviour
 #if !UNITY_EDITOR && UNITY_WEBGL
         WebGLInput.captureAllKeyboardInput = true;
 #endif
-        slide_name = new string[Main_Blended.OBJ_main_blended.MAX_SLIDES];
-        slideInst = new string[Main_Blended.OBJ_main_blended.MAX_SLIDES];
-        videoSlides = new bool[Main_Blended.OBJ_main_blended.MAX_SLIDES];
-        worksheetSlides = new bool[Main_Blended.OBJ_main_blended.MAX_SLIDES];
+      //  slide_name = new string[Main_Blended.OBJ_main_blended.MAX_SLIDES];
+     //   slideInst = new string[Main_Blended.OBJ_main_blended.MAX_SLIDES];
+      //  videoSlides = new bool[Main_Blended.OBJ_main_blended.MAX_SLIDES];
+      //  worksheetSlides = new bool[Main_Blended.OBJ_main_blended.MAX_SLIDES];
 
-        slide_name = Main_Blended.OBJ_main_blended.SLIDE_NAMES;
-        slideInst = Main_Blended.OBJ_main_blended.TEACHER_INSTRUCTION;
-        videoSlides = Main_Blended.OBJ_main_blended.HAS_VIDEO;
-        worksheetSlides = Main_Blended.OBJ_main_blended.HAS_WORKSHEET;
+      //  slide_name = Main_Blended.OBJ_main_blended.SLIDE_NAMES;
+     //   slideInst = Main_Blended.OBJ_main_blended.TEACHER_INSTRUCTION;
+     //   videoSlides = Main_Blended.OBJ_main_blended.HAS_VIDEO;
+      //  worksheetSlides = Main_Blended.OBJ_main_blended.HAS_WORKSHEET;
 
-       GetTeacherInst();
-        getGameName();
+       //GetTeacherInst();
+      //  getGameName();
     }
 
     public void GetTeacherInst()

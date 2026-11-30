@@ -1,5 +1,4 @@
-﻿using System.Collections;
-using System.Collections.Generic;
+﻿using DLearners.PopUp;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -9,11 +8,10 @@ public class Audionext : MonoBehaviour
     public AudioSource AS_Empty;
     public AudioClip[] AudioClips;
     public int I_Qcount;
-    public GameObject G_Final;
-
+    public Button backButton;
     private void Start()
     {
-        G_Final.SetActive(false);
+        backButton.interactable = false;
         I_Qcount = 0;
         ShowObject();
     }
@@ -33,28 +31,33 @@ public class Audionext : MonoBehaviour
 
     public void BUT_Next()
     {
-        if(I_Qcount<AudioClips.Length-1)
+
+        backButton.interactable = true;
+        if (I_Qcount<AudioClips.Length-1)
         {
             I_Qcount++;
             ShowObject();
         }
         else
         {
-            G_Final.SetActive(true);
+#if DLWHITE_LABEL
+            PopUpsManager.Instance.ShowPopup(NormalPopUpTypes.ScoringActivityCompletePopUp);
+#endif
         }
-       
+
     }
     public void BUT_Back()
     {
-        if (I_Qcount >1)
+        if (I_Qcount >0)
         {
             I_Qcount--;
             ShowObject();
         }
         else
         {
-            G_Final.SetActive(true);
+            backButton.interactable = false;
         }
+
 
     }
 }
