@@ -141,7 +141,7 @@ MonoBehaviour:
   isLoadingAnimNeeded: 0
   thumbnailSprit: {fileID: -369004858089563195, guid: 29e4d56e2651e614289001fa76435c8c,
     type: 3}
-  videoUrl: https://caprics-images-1.s3.ap-south-1.amazonaws.com/Gamified+Learning/English+Videos/magic_e_song.m4v
+  videoUrl: https://caprics-images-1.s3.ap-south-1.amazonaws.com/Gamified+Learning/English+Videos/magic_e_song.mp4
 --- !u!1 &1135602195391830880
 GameObject:
   m_ObjectHideFlags: 0
@@ -204,7 +204,7 @@ VideoPlayer:
   - {fileID: 0}
   m_DirectAudioVolumes:
   - 1
-  m_Url: https://caprics-images-1.s3.ap-south-1.amazonaws.com/Gamified+Learning/English+Videos/magic_e_song.m4v
+  m_Url: https://caprics-images-1.s3.ap-south-1.amazonaws.com/Gamified+Learning/English+Videos/magic_e_song.mp4
   m_EnabledAudioTracks: 01
   m_DirectAudioMutes: 00
   m_ControlledAudioTrackCount: 1
